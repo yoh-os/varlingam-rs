@@ -21,6 +21,9 @@ jobs:
         with:
           toolchain: ${{ matrix.rust }}
           components: clippy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Build
         run: cargo build --verbose
       - name: Run tests
@@ -50,8 +53,8 @@ jobs:
       - name: Install maturin
         run: pip install maturin
       - name: Build Python wheel
-        run: maturin build --release
+        run: maturin build --release --features extension-module
       - name: Install and test
         run: |
           pip install target/wheels/*.whl
-          python -c "from varlingam import CausalDiscoverer; print('OK')"
+          python -c "from varlingam import CausalDiscoverer; print('Import OK')"
