@@ -30,7 +30,7 @@ The Python [`lingam`](https://github.com/cdt15/lingam) library is excellent for 
 
 ```bash
 pip install maturin
-git clone https://github.com/yoh-os/varlingam-rs.git
+git clone https://github.com/edy-os/varlingam-rs.git
 cd varlingam-rs
 maturin develop --release
 ```
@@ -39,7 +39,7 @@ maturin develop --release
 
 ```toml
 [dependencies]
-varlingam = { git = "https://github.com/yoh-os/varlingam-rs.git" }
+varlingam = { git = "https://github.com/edy-os/varlingam-rs.git" }
 ```
 
 ## Quick Start
